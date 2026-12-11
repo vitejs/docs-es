@@ -377,13 +377,13 @@ createServer()
 - **Tipo:** `boolean`
 - **Por defecto:** `true` (habilitado por defecto desde Vite 2.7)
 
-  Restringe el servicio de archivos fuera de la raíz del espacio de trabajo.
+  Restringe el servicio de archivos fuera de [`server.fs.allow`](#server-fs-allow), que por defecto es la raíz del espacio de trabajo.
 
 ## server.fs.allow
 
 - **Tipo:** `string[]`
 
-  Restringe los archivos que podrían servirse a través de `/@fs/`. Cuando `server.fs.strict` se coloca en `true`, el acceso a archivos fuera de esta lista de directorios que no se importaron de un archivo permitido resultará en un 403.
+  Restringe qué archivos puede servir el servidor de desarrollo, tanto bajo la raíz del proyecto como a través de `/@fs/`. Cuando `server.fs.strict` se coloca en `true`, el acceso a archivos fuera de esta lista de directorios que no se importaron de un archivo permitido resultará en un 403.
 
   Se pueden proporcionar tanto directorios como archivos.
 
